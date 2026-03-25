@@ -1,0 +1,127 @@
+.benefits {
+	position: relative;
+	margin-top: -70px;
+	padding-block: 50px 50px;
+	background: #7d6aa8;
+	overflow: hidden;
+
+/* 	&::before {
+		content: '';
+		position: absolute;
+		left: 50%;
+		top: 0;
+		transform: translate(-50%, -68%) rotate(180deg);;
+		width: 120%;
+		height: 210px;
+		border-radius: 0 0 50% 50%;
+		background: #dcd6e6;
+		z-index: 1;
+	} */
+
+	&::after {
+		content: '';
+		position: absolute;
+		left: 50%;
+		top: 88px;
+		transform: translateX(-50%);
+		width: min(100% - 160px, 1100px);
+		height: 180px;
+		border-radius: 50%;
+		background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.08) 42%, rgba(255, 255, 255, 0) 72%);
+		filter: blur(18px);
+		z-index: 1;
+		pointer-events: none;
+	}
+
+	.container {
+		position: relative;
+		z-index: 2;
+		width: min(100% - 32px, 1280px);
+		margin-inline: auto;
+
+		@media (max-width: 1023px){
+			width: min(100% - 48px, 960px);
+		}
+
+		@media (max-width: 767px) {
+			width: calc(100% - 32px);
+		}
+	}
+}
+
+.benefits__title {
+	max-width: 900px;
+	margin-inline: auto;
+	margin-bottom: 56px;
+	font-weight: 800;
+	font-size: 54px;
+	line-height: 1.1;
+	text-align: center;
+	text-transform: uppercase;
+	color: #fff;
+
+	@media (max-width: 1023px){
+		font-size: 42px;
+	}
+
+	@media (max-width: 767px) {
+		font-size: 30px;
+		margin-bottom: 32px;
+	}
+}
+
+.benefits__items {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 28px;
+
+	@media (max-width: 1023px){
+		grid-template-columns: 1fr;
+	}
+
+	@media (max-width: 767px) {
+		gap: 20px;
+	}
+}
+
+.benefits-card {
+	padding: 28px 28px 24px;
+	border-radius: 28px;
+	background: #efe4ad;
+	box-shadow: 0 10px 24px rgba(48, 28, 76, 0.08);
+
+	&--full {
+		grid-column: 1 / -1;
+		max-width: 860px;
+		margin-inline: auto;
+		text-align: center;
+	}
+
+	@media (max-width: 767px) {
+		padding: 22px 20px 20px;
+		border-radius: 22px;
+	}
+}
+
+.benefits-card__title {
+	margin-bottom: 10px;
+	font-weight: 800;
+	font-size: 24px;
+	line-height: 1.2;
+	color: #202020;
+
+	@media (max-width: 767px) {
+		font-size: 20px;
+	}
+}
+
+.benefits-card__text {
+	font-weight: 500;
+	font-size: 21px;
+	line-height: 1.35;
+	color: #2a2a2a;
+
+	@media (max-width: 767px) {
+		font-size: 17px;
+	}
+}
