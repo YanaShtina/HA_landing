@@ -1,7 +1,7 @@
 
-import './modules/data-short.js';
-/* import './modules/data.js'; */
-import initTest from './modules/test.js';
+import initFaq from './modules/initFaq.js';
 
-initTest();
+initFaq();
+
+console.log('initFaq: start');
 

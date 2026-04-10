@@ -13,15 +13,20 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-  
+    <header class="header">
+        <div class="container"> 
+            <div class="header__inner">
+                <div class="header__title"><span>Школа Целителей Души</span> Марины Емцовой</div>
+                <div class="header__title">+1000 учеников нашли свой путь</div>
+            </div>
+        </div>
     </header>
 
     <main>
       
         <section class="hero">
             <div class="hero__right-img">
-                <img src="../img/hero.png" alt="">
+                <img src="img/hero.png" alt="">
             </div>
             <div class="container">
                 <div class="hero__left">
@@ -190,24 +195,132 @@
                             </ul>
                         </div>
         
-                        <a href="#contacts" class="about-speaker__button">НАПИСАТЬ МНЕ</a>
+                        <button href="#contacts" class=" btn about-speaker__button">Получить видео от автора</button>
                     </div>
         
                     <div class="about-speaker__visual">
                       
         
                         <div class="about-speaker__photo">
-                            <img src="./img/about-me-photo.jpeg" alt="Марина Емцова">
+                            <img src="img/about-me-photo.jpeg" alt="Марина Емцова">
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+ 
+
+        <section class="faq">
+            <div class="faq__bg">
+                <img src="img/faq-bg.png" alt="">
+            </div>
+        
+            <div class="container">
+                <h2 class="faq__title">Вопрос-Ответ</h2>
+        
+                <div class="faq__list" data-accordion>
+                    <div class="faq-item is-open">
+                        <button class="faq-item__head" type="button">
+                            <span class="faq-item__question">Как понять, что у меня есть дар?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+        
+                        <div class="faq-item__body">
+                            <div class="faq-item__content">
+                                <div class="faq-item__text-list">
+                                    <p>• У вас есть интерес к сфере эзотерики, вас туда прям тянет, как магнитом — значит способности есть и они хотят проявиться.</p>
+                                    <p>• Вы психолог или человек помогающих профессий — точно есть, вас не зря потянуло помогать людям, просто способности могут быть заблокированы или раскрыты не полностью.</p>
+                                    <p>• Вы эмпат — вы можете почувствовать чувства, эмоции, проблемы или состояния других людей, умеете сопереживать.</p>
+                                    <p>• В жизни вы сталкиваетесь с разного рода неизведанным или сверхъестественным, сущностями, духами, видите вещие сны или предчувствуете события.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="faq-item">
+                        <button class="faq-item__head" type="button">
+                            <span class="faq-item__question">Могу ли я посмотреть отзывы по работе с вами?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+        
+                        <div class="faq-item__body">
+                            <div class="faq-item__content">
+                                <div class="faq-item__media-layout">
+                                    <div class="faq-item__media">
+                                        <img src="img/faq-instagram.jpg" alt="">
+                                    </div>
+        
+                                    <div class="faq-item__info">
+                                        <p>
+                                            Конечно, все отзывы можно посмотреть в моем Инстаграме.
+                                        </p>
+        
+                                        <a href="#" class="faq-item__btn ">https://www.instagram.com/tiktak_psy/</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="faq-item">
+                        <button class="faq-item__head" type="button">
+                            <span class="faq-item__question">Смогу ли я подключаться к хроникам Акаши?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+        
+                        <div class="faq-item__body">
+                            <div class="faq-item__content">
+                                <p>
+                                    Да, уже в видео я дам технику, и вы сможете самостоятельно подключиться.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="faq-item">
+                        <button class="faq-item__head" type="button">
+                            <span class="faq-item__question">Как научиться подключаться к тонкому миру?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+        
+                        <div class="faq-item__body">
+                            <div class="faq-item__content">
+                                <p>
+                                    Это развивается через практику, чувствительность, настройку на себя и правильную технику. В видео я объясняю базовые шаги, с которых можно начать.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="faq__btn btn">
+                    <span>Получить видео</span>
+                </button>
+            </div>
+        </section>
+
+
+    
     </main>
 
-    <footer></footer>
-
-
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__left">
+                    <span>ФЛП Емцова Марина Сергеевна</span>
+                    <span>ИНН: 3332612668</span>
+                    <span>Адрес: Киев, ул. Галицкая, д.11, кв. 45</span>
+                </div>
+    
+                <div class="footer__right">
+                    <a href="tel:+380662191346">+380662191346</a>
+                    <a href="mailto:emcoarka@gmail.com">emcoarka@gmail.com</a>
+                    <a href="#">Договор оферты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/index.js"></script>
 </body>
 </html>
 

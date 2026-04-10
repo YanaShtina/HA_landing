@@ -1,6 +1,6 @@
 .about-speaker {
 	position: relative;
-	padding: 96px 0 110px;
+	padding: 30px 0 30px;
 	overflow: hidden;
 	background: #7d6cc8;
 
@@ -199,7 +199,7 @@
 		height: 100%;
 		background:
 			linear-gradient(180deg, rgba(125, 108, 200, 0.32) 0%, rgba(125, 108, 200, 0.32) 100%),
-			url("../../img/bg.jpg") center / contain no-repeat;
+			url("../img/bg.jpg") center / contain no-repeat;
 		opacity: 1;
 		mix-blend-mode: screen;
 		filter: blur(3px);
