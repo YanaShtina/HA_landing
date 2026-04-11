@@ -43,7 +43,16 @@
         color: aliceblue;
 
         span {
-            color:#efe4ac ;
+            color:#efe4ac;
         }
+
+
+	@media (max-width: 767px) {
+	font-size: 12px;
+
+	&._2 {
+		text-align: right;
+	}
+	}
     }
 }

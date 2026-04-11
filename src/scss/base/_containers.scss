@@ -38,11 +38,11 @@ $padding-mobile: 16px;
 	margin-inline: auto;
 
 	@media (max-width: 1023px){
-		width: min(100% - 48px, 960px);
+		width: 100%;
 	}
 
 	@media (max-width: 767px) {
-		width: calc(100% - 32px);
+		width: 100%;
 	}
   }
   

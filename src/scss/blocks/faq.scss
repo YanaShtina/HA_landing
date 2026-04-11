@@ -4,6 +4,11 @@
 	overflow: hidden;
 	background: linear-gradient(180deg, #efe7f4 0%, #eadff1 100%);
 
+	img {
+		opacity: 1;
+	}
+		
+	
 	&::before {
 		content: '';
 		position: absolute;

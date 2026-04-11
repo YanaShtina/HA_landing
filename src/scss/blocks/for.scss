@@ -2,6 +2,7 @@
 	padding: 96px 0;
 	background: #f3eee5;
 
+
 	&__title {
 		margin: 0 0 48px;
 		text-align: center;
@@ -64,8 +65,10 @@
 		}
 
 		&_psychologist {
-			background-image: url("../img/card_1_psychologist.png");
+			background-image: url("../img/1Professional woman in a cozy study.png");
 			background-position: right center;
+		
+			
 		}
 
 		&_tarot {
@@ -84,12 +87,13 @@
 		}
 
 		&_book {
-			background-image: url("../img/card_5_book_of_life.png");
+			background-image: url("../img/card_6_helping_professions.png");
+			
 			background-position: right center;
 		}
 
 		&_helping {
-			background-image: url("../img/card_6_helping_professions.png");
+			background-image: url("../img/card_5_book_of_life.png");
 			background-position: right center;
 		}
 
@@ -100,7 +104,7 @@
 		}
 
 		@media (max-width: 767px) {
-			min-height: 168px;
+			min-height: 140px;
 			padding: 22px 20px;
 			border-radius: 22px;
 			background-position: center right;
@@ -109,7 +113,7 @@
 				background:
 					linear-gradient(
 						90deg,
-						rgba(111, 84, 163, 0.94) 0%,
+						rgba(111, 84, 163, 0.6) 0%,
 						rgba(111, 84, 163, 0.88) 36%,
 						rgba(111, 84, 163, 0.7) 60%,
 						rgba(111, 84, 163, 0.26) 82%,
@@ -140,9 +144,11 @@
 		}
 
 		@media (max-width: 767px) {
-			width: min(100%, 280px);
+			width: 100%;
 			font-size: 16px;
 			line-height: 1.4;
+			text-align: center;
+			
 		}
 	}
 
@@ -160,7 +166,7 @@
 	}
 
 	@media (max-width: 767px) {
-		padding: 56px 0;
+		padding: 30px 0;
 
 		&__title {
 			margin-bottom: 28px;
